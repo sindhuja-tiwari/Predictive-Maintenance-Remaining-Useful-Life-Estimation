@@ -12,7 +12,7 @@ pydantic>=2.0
 
 # Vector store + local embeddings (no API key needed for embeddings)
 chromadb>=0.5
-sentence-transformers>=3.0
+sentence-transformers>=6.3.0
 
 # PDF ingestion for manuals
 pypdf>=4.0
