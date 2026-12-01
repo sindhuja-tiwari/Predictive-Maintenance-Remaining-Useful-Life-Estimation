@@ -2,7 +2,7 @@
 numpy>=1.26
 pandas>=2.0
 scikit-learn>=1.9.1
-xgboost>=3.0,<4
+xgboost>=3.4.1,<4
 
 # Agent + RAG stack
 langgraph>=0.2
